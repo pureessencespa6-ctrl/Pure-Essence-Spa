@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pure Essence Spa | Haridwar</title>
+  <meta name="description" content="Pure Essence Spa in Haridwar - Relaxing therapies, body massage, and wellness. Call +91 9997376448 or chat on WhatsApp to book your appointment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #F8F5F0;
+      --surface: #FFFFFF;
+      --sage-dark: #2C4A3E;
+      --sage-mid: #3E6655;
+      --sage-light: #E8F0EC;
+      --gold: #C69C53;
+      --gold-dark: #A8803B;
+      --text-main: #232B27;
+      --text-muted: #5C6B63;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1DA851;
+      --shadow: 0 12px 32px rgba(44, 74, 62, 0.10);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 90px; /* space for mobile sticky bar */
+    }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(44, 74, 62, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--sage-dark);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--sage-dark);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--gold-dark);
+    }
+
+    .header-phone {
+      display: none;
+      text-decoration: none;
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      border: 1px solid rgba(44, 74, 62, 0.15);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .header-phone:hover {
+      background: var(--sage-dark);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      background:
+        radial-gradient(circle at top right, rgba(198, 156, 83, 0.20), transparent 45%),
+        radial-gradient(circle at bottom left, rgba(62, 102, 85, 0.25), transparent 50%),
+        linear-gradient(155deg, #213A30 0%, #2C4A3E 60%, #375B4D 100%);
+      color: #FFFFFF;
+      padding: 64px 20px 72px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(198, 156, 83, 0.55);
+      color: #F5E6C8;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 6vw, 4.1rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p.subtitle {
+      font-size: clamp(1rem, 2.2vw, 1.15rem);
+      color: #E2EAE5;
+      max-width: 580px;
+      margin: 0 auto 28px;
+    }
+
+    /* Highlighted Phone Box */
+    .phone-highlight-card {
+      background: rgba(255, 255, 255, 0.10);
+      border: 1.5px solid rgba(198, 156, 83, 0.75);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin: 0 auto 26px;
+      max-width: 440px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+    }
+
+    .phone-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      color: #F3D9A4;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .phone-number-big {
+      display: inline-block;
+      font-size: clamp(1.65rem, 5vw, 2.25rem);
+      font-weight: 700;
+      color: #FFFFFF;
+      text-decoration: none;
+      letter-spacing: 0.8px;
+      transition: color 0.2s ease;
+    }
+
+    .phone-number-big:hover {
+      color: #F3D9A4;
+    }
+
+    /* Action Buttons */
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      justify-content: center;
+      align-items: stretch;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 26px;
+      border-radius: 999px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-call {
+      background: linear-gradient(135deg, var(--gold) 0%, #DFB76C 100%);
+      color: #1B2922;
+      box-shadow: 0 8px 22px rgba(198, 156, 83, 0.35);
+    }
+
+    .btn-call:hover {
+      background: linear-gradient(135deg, #D5AA5C 0%, #E7C37E 100%);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.32);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn svg {
+      width: 21px;
+      height: 21px;
+      flex-shrink: 0;
+    }
+
+    /* Container & Sections */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 52px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-title span {
+      display: inline-block;
+      color: var(--gold-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+
+    .section-title h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4vw, 2.7rem);
+      color: var(--sage-dark);
+      line-height: 1.15;
+    }
+
+    /* Services Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(44, 74, 62, 0.06);
+      text-align: center;
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .icon-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+      margin: 0 auto 16px;
+    }
+
+    .card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      color: var(--sage-dark);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Contact Section */
+    .contact-wrapper {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 32px 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(198, 156, 83, 0.28);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px;
+      border-radius: 14px;
+      background: var(--bg-cream);
+    }
+
+    .contact-item.highlight-item {
+      background: var(--sage-light);
+      border: 1.5px solid var(--sage-mid);
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--sage-dark);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 20px;
+    }
+
+    .contact-details small {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .contact-details a,
+    .contact-details span {
+      color: var(--sage-dark);
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-details a.big-contact-num {
+      font-size: 1.3rem;
+      color: #1D3A2E;
+    }
+
+    .contact-details a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #1F342B;
+      color: #D7E2DC;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: #F3D9A4;
+    }
+
+    /* Floating WhatsApp Button (Desktop & Mobile) */
+    .sticky-mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(44, 74, 62, 0.12);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      z-index: 999;
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .sticky-mobile-bar .btn {
+      padding: 12px 14px;
+      font-size: 0.95rem;
+    }
+
+    .floating-wa {
+      display: none;
+    }
+
+    /* Responsive Desktop Styles */
+    @media (min-width: 640px) {
+      .cta-group {
+        flex-direction: row;
+        max-width: none;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .contact-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 36px;
+      }
+
+      .header-phone {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      body {
+        padding-bottom: 0;
+      }
+
+      .sticky-mobile-bar {
+        display: none;
+      }
+
+      .floating-wa {
+        position: fixed;
+        right: 24px;
+        bottom: 24px;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: var(--whatsapp);
+        color: #FFFFFF;
+        display: grid;
+        place-items: center;
+        box-shadow: 0 10px 26px rgba(37, 211, 102, 0.45);
+        z-index: 999;
+        text-decoration: none;
+        transition: transform 0.2s ease, background 0.2s ease;
+      }
+
+      .floating-wa:hover {
+        transform: scale(1.08);
+        background: var(--whatsapp-dark);
+      }
+
+      .floating-wa svg {
+        width: 30px;
+        height: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-icon" aria-hidden="true">✦</div>
+        <div>
+          <span class="brand-text">Pure Essence Spa</span>
+          <span class="brand-sub">Haridwar • Wellness & Relaxation</span>
+        </div>
+      </a>
+      <a href="tel:+919997376448" class="header-phone">
+        📞 +91 9997376448
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="location-badge">📍 Haridwar, Uttarakhand</div>
+      <h1>Pure Essence Spa</h1>
+      <p class="subtitle">
+        Relax your body, refresh your mind, and experience calm & rejuvenating spa care in the peaceful city of Haridwar.
+      </p>
+
+      <!-- Highlighted Mobile Number -->
+      <div class="phone-highlight-card">
+        <div class="phone-label">For Booking & Inquiries (Call / WhatsApp)</div>
+        <a href="tel:+919997376448" class="phone-number-big">+91 9997376448</a>
+      </div>
+
+      <!-- Primary Working Action Buttons -->
+      <div class="cta-group">
+        <a href="tel:+919997376448" class="btn btn-call">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/>
+          </svg>
+          Call Now
+        </a>
+
+        <a href="https://wa.me/919997376448?text=Hello%20Pure%20Essence%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.26.1 1.67.79 1.96.93.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          WhatsApp Chat
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spa Experience / Services -->
+  <section class="container">
+    <div class="section-title">
+      <span>Our Wellness Care</span>
+      <h2>Relax, Restore & Rejuvenate</h2>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon-circle" aria-hidden="true">🌿</div>
+        <h3>Body Massage Therapies</h3>
+        <p>Soothing spa sessions designed to ease muscle tension, relieve stress, and restore your natural energy.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon-circle" aria-hidden="true">🕯️</div>
+        <h3>Peaceful Ambience</h3>
+        <p>A calm, hygienic, and welcoming space in Haridwar focused on complete comfort and relaxation.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon-circle" aria-hidden="true">💆</div>
+        <h3>Easy Appointment Booking</h3>
+        <p>Book your preferred time directly via phone call or WhatsApp chat for a smooth, hassle-free experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Details -->
+  <section class="container" style="padding-top: 10px;">
+    <div class="section-title">
+      <span>Get In Touch</span>
+      <h2>Contact Pure Essence Spa</h2>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-item highlight-item">
+        <div class="contact-icon" aria-hidden="true">📞</div>
+        <div class="contact-details">
+          <small>Mobile Number (Highlighted)</small>
+          <a href="tel:+919997376448" class="big-contact-num">+91 9997376448</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">✉️</div>
+        <div class="contact-details">
+          <small>Email Address</small>
+          <a href="mailto:pureessencespa6@gmail.com">pureessencespa6@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">📍</div>
+        <div class="contact-details">
+          <small>Location</small>
+          <span>Haridwar, Uttarakhand</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 <strong>Pure Essence Spa</strong>, Haridwar. All rights reserved.</p>
+    <p style="margin-top: 6px;">Call / WhatsApp: <strong>+91 9997376448</strong> | Email: pureessencespa6@gmail.com</p>
+  </footer>
+
+  <!-- Sticky Bottom Bar for Mobile -->
+  <div class="sticky-mobile-bar">
+    <a href="tel:+919997376448" class="btn btn-call">
+      📞 Call Now
+    </a>
+    <a href="https://wa.me/919997376448?text=Hello%20Pure%20Essence%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+      💬 WhatsApp
+    </a>
+  </div>
+
+  <!-- Floating WhatsApp Button for Desktop -->
+  <a href="https://wa.me/919997376448?text=Hello%20Pure%20Essence%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.26.1 1.67.79 1.96.93.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+</body>
+</html>
